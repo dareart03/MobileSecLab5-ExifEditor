@@ -1,0 +1,8 @@
+* text=auto
+*.kt text
+*.kts text
+*.xml text
+*.md text
+*.properties text
+gradlew text eol=lf
+*.bat text eol=crlf

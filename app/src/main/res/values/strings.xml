@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Редактор фото</string>
+
+    <string name="pick_image_title">Выберите изображение</string>
+    <string name="edit_tags_title">Редактирование тегов</string>
+
+    <string name="pick_photo">Выбрать фото</string>
+    <string name="edit_tags">Редактировать теги</string>
+
+    <string name="no_photo_selected">Фото не выбрано.\nНажмите «Выбрать фото», чтобы открыть галерею.</string>
+    <string name="exif_header">Exif-теги изображения</string>
+
+    <string name="tag_date">Дата создания</string>
+    <string name="tag_latitude">Широта</string>
+    <string name="tag_longitude">Долгота</string>
+    <string name="tag_make">Устройство</string>
+    <string name="tag_model">Модель устройства</string>
+    <string name="no_value">—</string>
+
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="date_format_hint">Формат: 2026:12:07 20:30:00</string>
+    <string name="coordinate_hint">Градусы, например 47.2345</string>
+
+    <string name="error_title">Ошибка</string>
+    <string name="error_date_format">Неверный формат даты. Ожидается ГГГГ:ММ:ДД ЧЧ:ММ:СС</string>
+    <string name="error_latitude">Введите широту от -90 до 90</string>
+    <string name="error_longitude">Введите долготу от -180 до 180</string>
+    <string name="error_coords_pair">Заполните обе координаты или оставьте обе пустыми</string>
+
+    <string name="permission_denied">Без доступа к фотографиям и геометкам изображений выбрать фото нельзя.</string>
+    <string name="no_images">На устройстве нет изображений</string>
+    <string name="selected_photo">Выбранное изображение</string>
+
+    <string name="import_failed">Не удалось импортировать фото: %1$s</string>
+    <string name="load_failed">Не удалось загрузить изображение: %1$s</string>
+    <string name="save_failed_title">Не удалось сохранить теги</string>
+    <string name="save_failed_message">Файл не изменён.</string>
+</resources>
